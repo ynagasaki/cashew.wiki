@@ -17,3 +17,6 @@ Some features that are worth noting explicitly.
 
 ### Tagging
 Should be able to tag line_items.
+
+### Planning
+For large and/or infrequent line items, should be able to "plan" for them. For example, saving each month to pay for a property tax payment, which only happens twice a year.
