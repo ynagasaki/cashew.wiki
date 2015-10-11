@@ -17,6 +17,3 @@ Some features that are worth noting explicitly.
 
 ### Tagging
 Should be able to tag line_items.
-
-
-That's all for now.
