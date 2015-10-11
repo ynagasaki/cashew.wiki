@@ -10,6 +10,13 @@ Shows useful info for RIGHT NOW. For example:
 * Some more general infos (e.g. balance-per-month)?
 
 ### Line items view
-Allows planning, adding, editing of books and their line items. Shows useful metrics like net balance per month.
+Allows planning, adding, editing of line items. Shows useful metrics like net balance per month.
+
+## Features
+Some features that are worth noting explicitly.
+
+### Tagging
+Should be able to tag line_items.
+
 
 That's all for now.
