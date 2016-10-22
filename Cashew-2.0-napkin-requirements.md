@@ -8,4 +8,6 @@ Current system has deficiencies stemming from an overly simple approach to track
 * No support for one-time payables/receivables. This is by design (outside of v1's scope), but no more!!
 * No good way to track recurring costs that are included in the cost of another line item: e.g. a monthly phone bill that you always pay with a credit card.
 
-More to come...
+## Ideas for improvement
+* There shouldn't really be a preset/known amount: just historical values with different aggregate operation options, e.g. average, last, maybe others.
+* The debt-to-income chart is really a kind of projection. Why not combine historical data with this "projection."
